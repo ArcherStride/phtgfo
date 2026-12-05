@@ -1,0 +1,52 @@
+{
+ "code": 0,
+ "message": "successfully",
+ "data": {
+  "routeSummary": {
+   "tokenIn": "0x55d398326f99059ff775485246999027b3197955",
+   "amountIn": "10000000000000000000",
+   "amountInUsd": "10.001312380154776",
+   "tokenOut": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+   "amountOut": "9987460188150372345",
+   "amountOutUsd": "9.99985398999645",
+   "gas": "193831",
+   "gasPrice": "50000000",
+   "gasUsd": "0.007225754410843667",
+   "l1FeeUsd": "0",
+   "extraFee": {
+    "feeAmount": "3",
+    "chargeFeeBy": "currency_in",
+    "isInBps": true,
+    "feeReceiver": "0xcee53eb001d4d1743ef9df333dcf45bc38622be9"
+   },
+   "route": [
+    [
+     {
+      "pool": "0x1e40450f8e21bb68490d7d91ab422888fb3d60f1",
+      "tokenIn": "0x55d398326f99059ff775485246999027b3197955",
+      "tokenOut": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+      "swapAmount": "9997000000000000000",
+      "amountOut": "9987460188150372345",
+      "exchange": "nomiswap-stable",
+      "poolType": "nomiswap-stable",
+      "poolExtra": {
+       "approvalAddress": "",
+       "blockNumber": 127220037
+      },
+      "extra": {
+       "_cs": "18268346072065937338",
+       "_ts": "1791812239",
+       "ri": "75723191cGhCtpQ-"
+      }
+     }
+    ]
+   ],
+   "routerAddress": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5",
+   "routeID": "75723191cGhCtpQ-",
+   "checksum": "18268346072065937338",
+   "timestamp": 1791812239
+  },
+  "routerAddress": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5"
+ },
+ "requestId": "75723191-7068-42b6-943e-a8bafcf85ce4"
+}

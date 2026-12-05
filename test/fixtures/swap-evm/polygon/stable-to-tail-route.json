@@ -1,0 +1,100 @@
+{
+ "code": 0,
+ "message": "successfully",
+ "data": {
+  "routeSummary": {
+   "tokenIn": "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359",
+   "amountIn": "10000000",
+   "amountInUsd": "9.944037110744382",
+   "tokenOut": "0xd6df932a45c0f255f85145f286ea0b292b21c90b",
+   "amountOut": "60055913011456688",
+   "amountOutUsd": "9.861727980925302",
+   "gas": "279245",
+   "gasPrice": "276476212074",
+   "gasUsd": "0.008111937067492516",
+   "l1FeeUsd": "0",
+   "extraFee": {
+    "feeAmount": "75",
+    "chargeFeeBy": "currency_in",
+    "isInBps": true,
+    "feeReceiver": "0xcee53eb001d4d1743ef9df333dcf45bc38622be9"
+   },
+   "route": [
+    [
+     {
+      "pool": "pmm_8_0x3c499c542cef5e3811e1192ce70d8cc03d5c3359_0xd6df932a45c0f255f85145f286ea0b292b21c90b",
+      "tokenIn": "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359",
+      "tokenOut": "0xd6df932a45c0f255f85145f286ea0b292b21c90b",
+      "swapAmount": "9925000",
+      "amountOut": "60055913011456688",
+      "exchange": "pmm-8/uniswapv3",
+      "poolType": "orderbook",
+      "poolExtra": {
+       "approvalAddress": "",
+       "blockNumber": 0
+      },
+      "extra": {
+       "_ce": {
+        "prCnt": 0,
+        "tgtAmtOut": "60055913011456688",
+        "ces": [
+         {
+          "pool": "0xc42bf5cd16d9eb1e892b66bb32a3892dcb7bb75c",
+          "tokenIn": "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359",
+          "tokenOut": "0xd6df932a45c0f255f85145f286ea0b292b21c90b",
+          "swapAmount": "9925000",
+          "amountOut": "59918958799183576",
+          "exchange": "uniswapv3",
+          "poolType": "uniswapv3",
+          "poolExtra": {
+           "swapFee": 3000,
+           "priceLimit": "4306310045",
+           "blockNumber": 95404498
+          },
+          "extra": {
+           "rAI": "0",
+           "nSqrtRx96": "6165183915324754732244214728105766",
+           "nT": 225253
+          }
+         }
+        ]
+       },
+       "_cs": "4302949492969874186",
+       "_fr": {
+        "amountOut": "59918958799183576",
+        "amountOutUsd": 9.83923885171963
+       },
+       "_fs": {
+        "pool": "0xc42bf5cd16d9eb1e892b66bb32a3892dcb7bb75c",
+        "tokenIn": "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359",
+        "tokenOut": "0xd6df932a45c0f255f85145f286ea0b292b21c90b",
+        "swapAmount": "9925000",
+        "amountOut": "59918958799183576",
+        "exchange": "uniswapv3",
+        "poolType": "uniswapv3",
+        "poolExtra": {
+         "swapFee": 3000,
+         "priceLimit": "4306310045",
+         "blockNumber": 95404498
+        },
+        "extra": {
+         "rAI": "0",
+         "nSqrtRx96": "6165183915324754732244214728105766",
+         "nT": 225253
+        }
+       },
+       "_ts": "1791812443",
+       "ri": "90d7d424lwdP2aFr"
+      }
+     }
+    ]
+   ],
+   "routerAddress": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5",
+   "routeID": "90d7d424lwdP2aFr",
+   "checksum": "4302949492969874186",
+   "timestamp": 1791812443
+  },
+  "routerAddress": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5"
+ },
+ "requestId": "90d7d424-9707-4fd9-a16b-bdbc579acb99"
+}

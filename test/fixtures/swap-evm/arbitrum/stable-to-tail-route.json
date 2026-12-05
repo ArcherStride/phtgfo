@@ -1,0 +1,72 @@
+{
+ "code": 0,
+ "message": "successfully",
+ "data": {
+  "routeSummary": {
+   "tokenIn": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+   "amountIn": "10000000",
+   "amountInUsd": "10.019035411672492",
+   "tokenOut": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+   "amountOut": "51771322693455003733",
+   "amountOutUsd": "9.933603843577236",
+   "gas": "330498",
+   "gasPrice": "20034000",
+   "gasUsd": "0.016746856588239534",
+   "l1FeeUsd": "0.00013612165428018215",
+   "extraFee": {
+    "feeAmount": "75",
+    "chargeFeeBy": "currency_in",
+    "isInBps": true,
+    "feeReceiver": "0xcee53eb001d4d1743ef9df333dcf45bc38622be9"
+   },
+   "route": [
+    [
+     {
+      "pool": "0xb0f6ca40411360c03d41c5ffc5f179b8403cdcf8",
+      "tokenIn": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+      "tokenOut": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+      "swapAmount": "9925000",
+      "amountOut": "51771322693455003733",
+      "exchange": "uniswapv3",
+      "poolType": "uniswapv3",
+      "poolExtra": {
+       "swapFee": 500,
+       "priceLimit": "1461300573427867316570072651998408279850435624080",
+       "blockNumber": 514127707
+      },
+      "extra": {
+       "_cs": "7506872021336327926",
+       "_ss": {
+        "pool": "0x716aa091d30a88a3e1874d56e99fbf1487cbc65a",
+        "tokenIn": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+        "tokenOut": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+        "swapAmount": "9925000",
+        "amountOut": "51639039975825263812",
+        "exchange": "dodo-dpp",
+        "poolType": "dodo-dpp",
+        "poolExtra": {
+         "type": "DPP",
+         "baseToken": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+         "quoteToken": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+         "blockNumber": 514127689
+        },
+        "extra": null
+       },
+       "_ts": "1791812277",
+       "nSqrtRx96": "34683738392984022501557",
+       "nT": -292847,
+       "rAI": "0",
+       "ri": "aa6cfcfcWdtKNYnL"
+      }
+     }
+    ]
+   ],
+   "routerAddress": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5",
+   "routeID": "aa6cfcfcWdtKNYnL",
+   "checksum": "7506872021336327926",
+   "timestamp": 1791812277
+  },
+  "routerAddress": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5"
+ },
+ "requestId": "aa6cfcfc-59db-4a35-89cb-44489fb8795e"
+}

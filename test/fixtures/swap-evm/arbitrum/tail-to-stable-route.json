@@ -1,0 +1,80 @@
+{
+ "code": 0,
+ "message": "successfully",
+ "data": {
+  "routeSummary": {
+   "tokenIn": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+   "amountIn": "10000000000000000000",
+   "amountInUsd": "1.9187463883037037",
+   "tokenOut": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+   "amountOut": "1902047",
+   "amountOutUsd": "1.905667624766543",
+   "gas": "356167",
+   "gasPrice": "20014000",
+   "gasUsd": "0.018029528516167792",
+   "l1FeeUsd": "0.00013612165428018215",
+   "extraFee": {
+    "feeAmount": "75",
+    "chargeFeeBy": "currency_out",
+    "isInBps": true,
+    "feeReceiver": "0xcee53eb001d4d1743ef9df333dcf45bc38622be9"
+   },
+   "route": [
+    [
+     {
+      "pool": "0x7cc39a13b977532c0273b43e99a7c72bf21004edf58732036fa0044df3e20551",
+      "tokenIn": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+      "tokenOut": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+      "swapAmount": "10000000000000000000",
+      "amountOut": "1916420",
+      "exchange": "uniswap-v4",
+      "poolType": "uniswap-v4",
+      "poolExtra": {
+       "blockNumber": 514126059,
+       "router": "0xa51afafe0263b40edaef0df8781ea9aa03e381a3",
+       "permit2Addr": "0x000000000022d473030f116ddee9f6b43ac78ba3",
+       "tokenIn": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+       "tokenOut": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+       "fee": 500,
+       "tickSpacing": 10,
+       "hookAddress": "0x0000000000000000000000000000000000000000",
+       "hookData": "",
+       "priceLimit": "4295558253"
+      },
+      "extra": {
+       "HookSwapInfo": null,
+       "_cs": "14578218871278119827",
+       "_ss": {
+        "pool": "0x716aa091d30a88a3e1874d56e99fbf1487cbc65a",
+        "tokenIn": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+        "tokenOut": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+        "swapAmount": "10000000000000000000",
+        "amountOut": "1912866",
+        "exchange": "dodo-dpp",
+        "poolType": "dodo-dpp",
+        "poolExtra": {
+         "type": "DPP",
+         "baseToken": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+         "quoteToken": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+         "blockNumber": 514127819
+        },
+        "extra": null
+       },
+       "_ts": "1791812288",
+       "nSqrtRx96": "34662356686694930284211",
+       "nT": -292859,
+       "rAI": "0",
+       "ri": "8fa97babS5xFg5KQ"
+      }
+     }
+    ]
+   ],
+   "routerAddress": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5",
+   "routeID": "8fa97babS5xFg5KQ",
+   "checksum": "14578218871278119827",
+   "timestamp": 1791812288
+  },
+  "routerAddress": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5"
+ },
+ "requestId": "8fa97bab-4b9c-4583-9290-5048419fa428"
+}

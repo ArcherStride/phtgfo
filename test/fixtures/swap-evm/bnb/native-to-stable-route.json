@@ -1,0 +1,70 @@
+{
+ "code": 0,
+ "message": "successfully",
+ "data": {
+  "routeSummary": {
+   "tokenIn": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "amountIn": "20000000000000000",
+   "amountInUsd": "14.911452576406596",
+   "tokenOut": "0x55d398326f99059ff775485246999027b3197955",
+   "amountOut": "14883443578438500404",
+   "amountOutUsd": "14.883657900825586",
+   "gas": "330498",
+   "gasPrice": "50000000",
+   "gasUsd": "0.012320513133993068",
+   "l1FeeUsd": "0",
+   "extraFee": {
+    "feeAmount": "15",
+    "chargeFeeBy": "currency_in",
+    "isInBps": true,
+    "feeReceiver": "0xcee53eb001d4d1743ef9df333dcf45bc38622be9"
+   },
+   "route": [
+    [
+     {
+      "pool": "0x172fcd41e0913e95784454622d1c3724f546f849",
+      "tokenIn": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+      "tokenOut": "0x55d398326f99059ff775485246999027b3197955",
+      "swapAmount": "19970000000000000",
+      "amountOut": "14883443578438500404",
+      "exchange": "pancake-v3",
+      "poolType": "pancake-v3",
+      "poolExtra": {
+       "swapFee": 100,
+       "priceLimit": "1461446703485210103287273052203988822378723970341",
+       "blockNumber": 127220036
+      },
+      "extra": {
+       "_cs": "8948637055242013824",
+       "_ss": {
+        "pool": "0xf524c1bc1c64a2c99bc7eccf19ede9a1d89d5a7c",
+        "tokenIn": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+        "tokenOut": "0x55d398326f99059ff775485246999027b3197955",
+        "swapAmount": "19970000000000000",
+        "amountOut": "14884148149240197404",
+        "exchange": "tessera",
+        "poolType": "tessera",
+        "poolExtra": {
+         "blockNumber": 127220027,
+         "tesseraSwap": "0x55555522005BcAE1c2424D474BfD5ed477749E3e"
+        },
+        "extra": null
+       },
+       "_ts": "1791812228",
+       "nSqrtRx96": "2901985331000039897114311500",
+       "nT": -66143,
+       "rAI": "0",
+       "ri": "76d6165dqJxGa7mv"
+      }
+     }
+    ]
+   ],
+   "routerAddress": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5",
+   "routeID": "76d6165dqJxGa7mv",
+   "checksum": "8948637055242013824",
+   "timestamp": 1791812228
+  },
+  "routerAddress": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5"
+ },
+ "requestId": "76d6165d-a89c-466b-b9af-0728c7b58004"
+}

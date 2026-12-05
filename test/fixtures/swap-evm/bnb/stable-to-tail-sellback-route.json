@@ -1,0 +1,81 @@
+{
+ "code": 0,
+ "message": "successfully",
+ "data": {
+  "routeSummary": {
+   "tokenIn": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+   "amountIn": "4260813343642076550",
+   "amountInUsd": "9.923129666311064",
+   "tokenOut": "0x55d398326f99059ff775485246999027b3197955",
+   "amountOut": "9917395420618097703",
+   "amountOutUsd": "9.91488053836662",
+   "gas": "287581",
+   "gasPrice": "50000000",
+   "gasUsd": "0.01071964047405872",
+   "l1FeeUsd": "0",
+   "extraFee": {
+    "feeAmount": "",
+    "chargeFeeBy": "",
+    "isInBps": false,
+    "feeReceiver": ""
+   },
+   "route": [
+    [
+     {
+      "pool": "0x47516855520496b84a169f7bb92ace7ffb6e8c535bccb52a308ccff113aeccfb",
+      "tokenIn": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+      "tokenOut": "0x55d398326f99059ff775485246999027b3197955",
+      "swapAmount": "4260813343642076550",
+      "amountOut": "9917395420618097703",
+      "exchange": "pancake-infinity-cl-brevis",
+      "poolType": "pancake-infinity-cl",
+      "poolExtra": {
+       "blockNumber": 127219488,
+       "vault": "0x238a358808379702088667322f80ac48bad5e6c4",
+       "poolManager": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+       "permit2Addr": "0x31c2f6fcff4f8759b3bd5bf0e1084a055615c768",
+       "tokenIn": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+       "tokenOut": "0x55d398326f99059ff775485246999027b3197955",
+       "fee": 8388608,
+       "parameters": "0x0000000000000000000000000000000000000000000000000000000000320040",
+       "hookAddress": "0x1a3dfbcac585e22f993cc8e09bcc0db388cc1ca3",
+       "hookData": "",
+       "priceLimit": "4299855744",
+       "swapFee": 2800
+      },
+      "extra": {
+       "HookSwapInfo": null,
+       "_cs": "8156545329336158008",
+       "_ss": {
+        "pool": "0x2b1ab050d9975c5449b12b2a084630f51d14d80f",
+        "tokenIn": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+        "tokenOut": "0x55d398326f99059ff775485246999027b3197955",
+        "swapAmount": "4260813343642076550",
+        "amountOut": "9908270690039813831",
+        "exchange": "babyswap",
+        "poolType": "uniswap-v2",
+        "poolExtra": {
+         "fee": 2,
+         "feePrecision": 1000,
+         "blockNumber": 127219152
+        },
+        "extra": null
+       },
+       "_ts": "1791812249",
+       "nSqrtRx96": "121043136151199639544011030834",
+       "nT": 8476,
+       "rAI": "0",
+       "ri": "22a96663AXFL9rpg"
+      }
+     }
+    ]
+   ],
+   "routerAddress": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5",
+   "routeID": "22a96663AXFL9rpg",
+   "checksum": "8156545329336158008",
+   "timestamp": 1791812249
+  },
+  "routerAddress": "0x6131B5fae19EA4f9D964eAc0408E4408b66337b5"
+ },
+ "requestId": "22a96663-0171-4bf6-ba60-16a33c760e4d"
+}
